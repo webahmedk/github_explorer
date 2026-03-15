@@ -1,5 +1,4 @@
 # GitHub Explorer
-
 ## Overview
 
 GitHub Explorer is a React-based web application that uses the GitHub API to explore GitHub users, their repositories, and their activity. The application allows users to search for any GitHub username and view detailed information about that profile.
